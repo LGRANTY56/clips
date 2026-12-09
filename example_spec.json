@@ -1,0 +1,5 @@
+{"name": "example", "accent": [110, 160, 255], "bg": [[20, 20, 80], [5, 5, 25]],
+ "beats": [[0.0, 3.6, 96, "An octopus has *3 hearts*"],
+           [3.6, 7.6, 80, "Two pump blood to the *gills*"],
+           [7.6, 11.6, 80, "And its blood is *blue*, not red"],
+           [11.6, 14.5, 76, "The main heart *stops* when it swims"]]}
