@@ -1,0 +1,5 @@
+{"name": "kfc-japan", "accent": [255, 210, 90], "bg": [[150, 20, 28], [40, 5, 10]],
+ "beats": [[0.0, 3.6, 92, "In Japan, Christmas dinner is often *KFC*"],
+           [3.6, 7.6, 80, "It started with a *1974* ad campaign"],
+           [7.6, 11.6, 80, "Families *pre-order* their buckets weeks ahead"],
+           [11.6, 14.5, 76, "Christmas Eve queues can last *hours*"]]}
