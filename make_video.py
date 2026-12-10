@@ -71,9 +71,12 @@ def render(v, out):
     maxw = W - LEFT - RIGHT
     pre = [(s, e, layout(txt, sz, maxw)) for s, e, sz, txt in v["beats"]]
     tmp = out[:-4] + ".tmp.mp4"
+    wav = out[:-4] + ".tmp.wav"
+    from audio import make_soundtrack
+    make_soundtrack(wav, DUR, [b[0] for b in v["beats"][1:]] + [OUTRO], seed=v.get("name", out))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-shortest",
-           "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k",
+           "-i", wav, "-shortest",
+           "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
            "-movflags", "+faststart", tmp]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     n = int(DUR * FPS)
@@ -124,6 +127,7 @@ def render(v, out):
     p.stdin.close()
     if p.wait() == 0:
         os.replace(tmp, out)
+        os.remove(wav)
     else:
         sys.exit("ffmpeg failed for " + out)
 
