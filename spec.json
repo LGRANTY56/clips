@@ -1,5 +1,5 @@
-{"name": "onion-tears", "accent": [255, 210, 90], "bg": [[15, 65, 60], [5, 20, 22]],
- "beats": [[0.0, 3.6, 92, "Onion tears come from a *chemical defence*"],
-           [3.6, 7.6, 80, "Cutting breaks its cells and releases a *sulfur gas*"],
-           [7.6, 11.6, 80, "The gas *stings* your eyes, so they flood with *tears*"],
-           [11.6, 14.5, 76, "Chill the onion first: *less gas*, fewer tears"]]}
+{"name": "lentils-new-year", "accent": [255, 200, 70], "bg": [[20, 90, 45], [5, 30, 15]],
+ "beats": [[0.0, 3.6, 92, "Italians eat *lentils* at midnight on New Year's"],
+           [3.6, 7.6, 80, "Their little round shape looks like *coins*"],
+           [7.6, 11.6, 80, "The more you eat, the more *money* next year"],
+           [11.6, 14.5, 76, "Served with *cotechino*, a rich pork sausage"]]}
