@@ -1,5 +1,5 @@
-{"name": "lentils-new-year", "accent": [255, 200, 70], "bg": [[20, 90, 45], [5, 30, 15]],
- "beats": [[0.0, 3.6, 92, "Italians eat *lentils* at midnight on New Year's"],
-           [3.6, 7.6, 80, "Their little round shape looks like *coins*"],
-           [7.6, 11.6, 80, "The more you eat, the more *money* next year"],
-           [11.6, 14.5, 76, "Served with *cotechino*, a rich pork sausage"]]}
+{"name": "panettone-upside-down", "accent": [255, 205, 90], "bg": [[125, 18, 30], [35, 6, 12]],
+ "beats": [[0.0, 3.6, 92, "Panettone is cooled *upside down*"],
+           [3.6, 7.6, 80, "Bakers skewer it and hang it *head-first* for hours"],
+           [7.6, 11.6, 80, "Or its airy, buttery dome *collapses* as it cools"],
+           [11.6, 14.5, 76, "So which wins: *panettone* or *pandoro*"]]}
