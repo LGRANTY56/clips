@@ -1,5 +1,5 @@
-{"name": "carbonara-young", "accent": [255, 205, 70], "bg": [[70, 40, 20], [20, 10, 5]],
- "beats": [[0.0, 3.6, 92, "Carbonara is *younger* than your grandparents"],
-           [3.6, 7.6, 80, "It first shows up in print in *1950*"],
-           [7.6, 11.6, 80, "Italy's first printed recipe, 1954, even had *garlic*"],
-           [11.6, 14.5, 76, "Garlic in carbonara: *yes* or *never*?"]]}
+{"name": "wasabi-fake", "accent": [150, 230, 90], "bg": [[20, 60, 30], [5, 20, 10]],
+ "beats": [[0.0, 3.6, 92, "That wasabi on your sushi is probably *fake*"],
+           [3.6, 7.6, 80, "It's usually *horseradish*, mustard and *green dye*"],
+           [7.6, 11.6, 80, "Real wasabi is a rare root, *grated fresh*"],
+           [11.6, 14.5, 76, "Ever tasted the *real* thing? *Yes* or *no*?"]]}
