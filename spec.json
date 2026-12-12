@@ -1,5 +1,5 @@
-{"name": "mince-pies-meat", "accent": [235, 70, 60], "bg": [[18, 70, 40], [5, 25, 12]],
- "beats": [[0.0, 3.6, 92, "Mince pies used to have *real meat* inside"],
-           [3.6, 7.6, 80, "Medieval cooks mixed minced *mutton* with fruit and spices"],
-           [7.6, 11.6, 80, "The meat faded out, but many still use *suet*: beef fat"],
-           [11.6, 14.5, 76, "Meaty mince pie: *yes* or *no*?"]]}
+{"name": "carbonara-young", "accent": [255, 205, 70], "bg": [[70, 40, 20], [20, 10, 5]],
+ "beats": [[0.0, 3.6, 92, "Carbonara is *younger* than your grandparents"],
+           [3.6, 7.6, 80, "It first shows up in print in *1950*"],
+           [7.6, 11.6, 80, "Italy's first printed recipe, 1954, even had *garlic*"],
+           [11.6, 14.5, 76, "Garlic in carbonara: *yes* or *never*?"]]}
