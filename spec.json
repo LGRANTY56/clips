@@ -1,5 +1,5 @@
-{"name": "panettone-upside-down", "accent": [255, 205, 90], "bg": [[125, 18, 30], [35, 6, 12]],
- "beats": [[0.0, 3.6, 92, "Panettone is cooled *upside down*"],
-           [3.6, 7.6, 80, "Bakers skewer it and hang it *head-first* for hours"],
-           [7.6, 11.6, 80, "Or its airy, buttery dome *collapses* as it cools"],
-           [11.6, 14.5, 76, "So which wins: *panettone* or *pandoro*"]]}
+{"name": "tiramisu-young", "accent": [240, 200, 140], "bg": [[78, 46, 24], [22, 12, 6]],
+ "beats": [[0.0, 3.6, 92, "Tiramisù is *NOT* an old Italian recipe"],
+           [3.6, 7.6, 80, "It only appears in *northeast Italy* in the 1960s–70s"],
+           [7.6, 11.6, 80, "Its name is Venetian for *“pick me up”*"],
+           [11.6, 14.5, 76, "Did you think it was *centuries* old?"]]}
