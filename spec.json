@@ -1,5 +1,5 @@
-{"name": "wasabi-fake", "accent": [150, 230, 90], "bg": [[20, 60, 30], [5, 20, 10]],
- "beats": [[0.0, 3.6, 92, "That wasabi on your sushi is probably *fake*"],
-           [3.6, 7.6, 80, "It's usually *horseradish*, mustard and *green dye*"],
-           [7.6, 11.6, 80, "Real wasabi is a rare root, *grated fresh*"],
-           [11.6, 14.5, 76, "Ever tasted the *real* thing? *Yes* or *no*?"]]}
+{"name": "alfredo-no-cream", "accent": [255, 210, 80], "bg": [[70, 45, 15], [18, 10, 4]],
+ "beats": [[0.0, 3.6, 92, "Italians don't make *creamy* Alfredo"],
+           [3.6, 7.6, 80, "The Roman original has *no cream* at all"],
+           [7.6, 11.6, 80, "Just fettuccine, *butter* and *Parmigiano*"],
+           [11.6, 14.5, 76, "Team *butter* or team *cream*?"]]}
