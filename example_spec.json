@@ -1,5 +1,5 @@
-{"name": "example", "accent": [110, 160, 255], "bg": [[20, 20, 80], [5, 5, 25]],
- "beats": [[0.0, 3.6, 96, "An octopus has *3 hearts*"],
-           [3.6, 7.6, 80, "Two pump blood to the *gills*"],
-           [7.6, 11.6, 80, "And its blood is *blue*, not red"],
-           [11.6, 14.5, 76, "The main heart *stops* when it swims"]]}
+{"name":"alfredo-test","accent":[255,214,90],"bg":[[150,30,25],[40,8,6]],
+ "emojis":["🍝","🧈","🇺🇸"],
+ "beats":[[0.0,3.0,100,"Real Alfredo has *no cream*"],
+          [3.0,6.2,84,"In Rome it's just pasta, *butter* and *Parmigiano*"],
+          [6.2,9.4,84,"The creamy version? That's *American*"]]}

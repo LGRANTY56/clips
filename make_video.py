@@ -64,65 +64,77 @@ def make_blob_layer(accent):
     L = L.filter(ImageFilter.GaussianBlur(160))
     return np.asarray(L).astype(np.float32)
 
+EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+_EMOJI = {}
+def emoji_img(ch, size):
+    key = (ch, size)
+    if key not in _EMOJI:
+        f = ImageFont.truetype(EMOJI_FONT, 109)
+        im = Image.new("RGBA", (160, 160), (0, 0, 0, 0))
+        ImageDraw.Draw(im).text((10, 10), ch, font=f, embedded_color=True)
+        bb = im.getbbox() or (0, 0, 160, 160)
+        im = im.crop(bb)
+        sc = size / max(im.size)
+        _EMOJI[key] = im.resize((max(1, int(im.size[0] * sc)), max(1, int(im.size[1] * sc))), Image.LANCZOS)
+    return _EMOJI[key]
+
 def render(v, out):
+    """v2 style: short (~9-10s), big food emoji, hook fully visible on the first frame, no outro."""
     accent = v["accent"]
     base = bg_frame(*v["bg"], 0, None)
     blobs = make_blob_layer(accent)
     maxw = W - LEFT - RIGHT
-    pre = [(s, e, layout(txt, sz, maxw)) for s, e, sz, txt in v["beats"]]
+    beats = v["beats"]
+    dur = float(v.get("duration", beats[-1][1] + 0.3))
+    pre = [(s, e, layout(txt, sz, maxw)) for s, e, sz, txt in beats]
+    emo = v.get("emoji")
+    emo_by_beat = v.get("emojis") or [emo] * len(beats)
     tmp = out[:-4] + ".tmp.mp4"
     wav = out[:-4] + ".tmp.wav"
     from audio import make_soundtrack
-    make_soundtrack(wav, DUR, [b[0] for b in v["beats"][1:]] + [OUTRO], seed=v.get("name", out))
+    make_soundtrack(wav, dur, [b[0] for b in beats[1:]], seed=v.get("name", out))
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-i", wav, "-shortest",
            "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k",
            "-movflags", "+faststart", tmp]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    n = int(DUR * FPS)
+    n = int(dur * FPS)
+    handle = v.get("handle", "@thefoodfactsdaily")
     for i in range(n):
         t = i / FPS
-        off = int(300 + 280 * math.sin(t * 0.35))
+        off = int(300 + 280 * math.sin(t * 0.5))
         arr = np.clip(base + blobs[off:off + H], 0, 255).astype(np.uint8)
         img = Image.fromarray(arr)
         d = ImageDraw.Draw(img)
-        # progress bar
-        d.rounded_rectangle((LEFT, 300, W - LEFT, 312), 6, fill=(70, 70, 70))
-        d.rounded_rectangle((LEFT, 300, LEFT + (W - 2 * LEFT) * min(1, t / DUR), 312), 6, fill=accent)
-        if t < OUTRO:
-            # label
-            lab = "FACT YOU WON'T BELIEVE" if t < 3.6 else "HERE'S WHY"
-            d.text((LEFT, 360), lab, font=font(40), fill=accent)
-            for s, e, (lines, f, space) in pre:
-                if not (s <= t < e): continue
-                k = ease((t - s) / 0.35)
-                fade_out = ease((e - t) / 0.2) if e - t < 0.2 and e < OUTRO else 1
-                lh = int(f.size * 1.22)
-                total = lh * len(lines)
-                y0 = MID_Y - total // 2 + int((1 - k) * 60)
-                alpha = k * fade_out
-                for li, (words, lw) in enumerate(lines):
-                    x = LEFT
-                    for w, h, ww in words:
-                        col = accent if h else (255, 255, 255)
-                        col = tuple(int(c * alpha + 0 * (1 - alpha)) for c in col)
-                        # shadow
-                        d.text((x + 4, y0 + li * lh + 5), w, font=f, fill=(0, 0, 0))
-                        d.text((x, y0 + li * lh), w, font=f, fill=col)
-                        x += ww + space
-                # pop scale on hook: underline accent bar
-                if s == 0.0:
-                    bw = int((W - LEFT - RIGHT) * 0.35 * ease((t - 0.3) / 0.5))
-                    d.rounded_rectangle((LEFT, y0 + total + 30, LEFT + bw, y0 + total + 44), 7, fill=accent)
-        else:
-            k = ease((t - OUTRO) / 0.4)
-            f1, f2 = font(84), font(54)
-            y = 760 + int((1 - k) * 60)
-            for line, ff, col in [("Did you know", f1, (255, 255, 255)), ("this one?", f1, accent),
-                                  ("Follow for a new", f2, (255, 255, 255)), ("fact every day", f2, (255, 255, 255))]:
-                d.text((LEFT + 4, y + 5), line, font=ff, fill=(0, 0, 0))
-                d.text((LEFT, y), line, font=ff, fill=tuple(int(c * k) for c in col))
-                y += int(ff.size * 1.25) + (40 if line == "this one?" else 0)
+        d.rounded_rectangle((LEFT, 250, W - LEFT, 262), 6, fill=(70, 70, 70))
+        d.rounded_rectangle((LEFT, 250, LEFT + (W - 2 * LEFT) * min(1, t / dur), 262), 6, fill=accent)
+        d.text((LEFT, 290), handle, font=font(36), fill=(235, 235, 235))
+        bi = max([k for k, (s, e, _) in enumerate(pre) if s <= t] or [0])
+        s0 = pre[bi][0]
+        # emoji: big, bobbing, pops on each new beat
+        ch = emo_by_beat[min(bi, len(emo_by_beat) - 1)]
+        if ch:
+            pop = 1.0 + 0.18 * max(0.0, 1 - (t - s0) / 0.25) if bi > 0 else 1.0
+            size = int(420 * pop)
+            em = emoji_img(ch, 420)
+            if pop != 1.0:
+                em = em.resize((int(em.size[0] * pop), int(em.size[1] * pop)), Image.BILINEAR)
+            cx, cy = (W - RIGHT + LEFT) // 2, 640 + int(14 * math.sin(t * 3.2))
+            img.paste(em, (cx - em.size[0] // 2, cy - em.size[1] // 2), em)
+            d = ImageDraw.Draw(img)
+        s, e, (lines, f, space) = pre[bi]
+        k = 1.0 if bi == 0 else ease((t - s) / 0.18)
+        lh = int(f.size * 1.2)
+        total = lh * len(lines)
+        y0 = 1180 - total // 2 + int((1 - k) * 40)
+        for li, (words, lw) in enumerate(lines):
+            x = LEFT
+            for w, h, ww in words:
+                col = accent if h else (255, 255, 255)
+                col = tuple(int(c * k) for c in col)
+                d.text((x + 4, y0 + li * lh + 5), w, font=f, fill=(0, 0, 0))
+                d.text((x, y0 + li * lh), w, font=f, fill=col)
+                x += ww + space
         p.stdin.write(img.tobytes())
     p.stdin.close()
     if p.wait() == 0:

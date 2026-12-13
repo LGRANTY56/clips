@@ -9,6 +9,14 @@ Last review: 2026-12-11 (only 2.5 days of posting data so far, treat as early si
 - Product lines in captions only on related posts. End captions with a question.
 - YouTube only accepts 1 upload/day (Windsor plan limit): put the day's strongest topic (Italian or Christmas) in the FIRST slot of the day so it's the one that reaches YouTube.
 
+
+## Format change (2026-12-13, after first-week data)
+- Week 1 problem: 60-75% of viewers swiped away in the first 3 seconds, average watch ~4s of 17s, and views per Reel fell from ~1,400 to ~300 when posting went from 1-2 to 4 a day (total daily views stayed flat ~2,000).
+- New format (make_video.py v2): ~9.5s, 3 beats, a big food emoji per beat, hook fully on screen from frame 1, no outro. See example_spec.json.
+- Back to 2 posts a day (12:21 and 19:21) so each post gets more reach.
+- Hook rules: 4-7 words, a claim that contradicts what people believe ("Real Alfredo has no cream", "You've been eating X wrong"). No "did you know".
+- Topic mix: about 2 in 3 posts Italian myth-busters / "Italians would never..." (they get 3x the views); about 1 in 3 general food myths with the same "you've been lied to" angle.
+
 ## What's working (IG Reels, views / reach as of 11 Dec)
 - Italian myth-busters win: tomatoes "Italian food without tomatoes" 1,511 / 1,147; "nobody in Italy calls it Feast of the Seven Fishes" 1,158 / 931 (also best on YouTube: 132 views).
 - General food facts trail: cashews 391, KFC Japan 342, carrots 254, onions 242 (all 0 likes, 0 comments).
