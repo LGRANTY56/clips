@@ -12,8 +12,8 @@ Last review: 2026-12-11 (only 2.5 days of posting data so far, treat as early si
 
 ## Format change (2026-12-13, after first-week data)
 - Week 1 problem: 60-75% of viewers swiped away in the first 3 seconds, average watch ~4s of 17s, and views per Reel fell from ~1,400 to ~300 when posting went from 1-2 to 4 a day (total daily views stayed flat ~2,000).
-- New format (make_video.py v2): ~9.5s, 3 beats, a big food emoji per beat, hook fully on screen from frame 1, no outro. See example_spec.json.
-- Back to 2 posts a day (12:21 and 19:21) so each post gets more reach.
+- Keep videos short: make_video.py v2 accepts the 4-beat spec but drops the outro. A real-footage + voiceover format is coming once the user unblocks stock footage.
+- Posting stays at 4 a day (user's choice). Make every one count: strongest topics first.
 - Hook rules: 4-7 words, a claim that contradicts what people believe ("Real Alfredo has no cream", "You've been eating X wrong"). No "did you know".
 - Topic mix: about 2 in 3 posts Italian myth-busters / "Italians would never..." (they get 3x the views); about 1 in 3 general food myths with the same "you've been lied to" angle.
 
