@@ -1,5 +1,5 @@
-{"name": "alfredo-no-cream", "accent": [255, 210, 80], "bg": [[70, 45, 15], [18, 10, 4]],
- "beats": [[0.0, 3.6, 92, "Italians don't make *creamy* Alfredo"],
-           [3.6, 7.6, 80, "The Roman original has *no cream* at all"],
-           [7.6, 11.6, 80, "Just fettuccine, *butter* and *Parmigiano*"],
-           [11.6, 14.5, 76, "Team *butter* or team *cream*?"]]}
+{"name":"pepperoni-peppers","voice":"en_US-joe-medium","hook_text":"Italy has no pepperoni",
+ "segments":[
+  {"text":"Order pepperoni pizza in Italy and you'll get peppers.","clip":"7489546","start":1},
+  {"text":"In Italian, peperoni means bell peppers. Pepperoni sausage was born in America; Italians ask for salame piccante.","clip":"8625875","start":1},
+  {"text":"Same word, totally different pizza. So, peppers or pepperoni, which team are you on?","clip":"3196001","start":1}]}
