@@ -130,7 +130,7 @@ def main(spec_path, out):
         vf = (f"fps={FPS},scale={W*1.12:.0f}:{H*1.12:.0f}:force_original_aspect_ratio=increase,crop={W*1.12:.0f}:{H*1.12:.0f},"
               f"zoompan=z='min(1+0.0025*on,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},"
               f"eq=saturation=1.15:contrast=1.05,format=yuv420p")
-        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{st:.2f}", "-t", f"{d:.3f}", "-i", src, "-an", "-vf", vf,
+        run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-ss", f"{st:.2f}", "-t", f"{d:.3f}", "-i", src, "-an", "-vf", vf,
              "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg])
         seg_files.append((seg, wav, d))
         for a, b, txt in caption_chunks(s["text"], d - 0.12):
