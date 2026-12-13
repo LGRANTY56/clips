@@ -1,5 +1,1 @@
-{"name":"caesar-salad-mexico","voice":"en_US-joe-medium","hook_text":"Caesar salad is Mexican",
- "segments":[
-  {"text":"Caesar salad isn't Italian, and it's not from ancient Rome either.","clip":"8802446","start":1},
-  {"text":"It was born in Tijuana, Mexico, in the 1920s, at a restaurant run by Italian immigrants.","clip":"3195728","start":1.5},
-  {"text":"The original had no anchovies, just Worcestershire sauce. So, anchovies: yes or no?","clip":"4474373","start":1}]}
+{"name": "strawberry-not-berry", "voice": "kokoro:af_heart", "hook_text": "Strawberries aren't berries", "segments": [{"text": "Strawberries aren't actually berries. But bananas are.", "clip": "2932294", "start": 1}, {"text": "To botanists, a berry grows from one flower's ovary, with its seeds inside. Bananas, grapes and even tomatoes count.", "clip": "8802316", "start": 0.3}, {"text": "Strawberries wear their seeds on the outside, so they don't. So, which team are you on: science or common sense?", "clip": "7033911", "start": 1}]}
