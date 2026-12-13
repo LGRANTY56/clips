@@ -43,7 +43,23 @@ def pexels(id_):
                 return out
     sys.exit(f"could not find a downloadable file for Pexels video {id_}")
 
+_KOKORO = None
+KOKORO_DIR = os.environ.get("KOKORO_DIR", "/home/claude/kokoro")
+
 def tts(text, voice, out):
+    """voice 'kokoro:<name>' uses Kokoro-82M (Apache-2.0, natural-sounding); otherwise a piper voice name."""
+    global _KOKORO
+    if voice.startswith("kokoro:"):
+        import soundfile as sf
+        from kokoro_onnx import Kokoro
+        if _KOKORO is None:
+            _KOKORO = Kokoro(os.path.join(KOKORO_DIR, "kokoro-v1.0.onnx"), os.path.join(KOKORO_DIR, "voices-v1.0.bin"))
+        name = voice.split(":", 1)[1]
+        lang = "en-gb" if name.startswith("b") else "en-us"
+        a, sr = _KOKORO.create(text, voice=name, speed=1.08, lang=lang)
+        a = (np.clip(a, -1, 1) * 32767).astype(np.int16)
+        sf.write(out, a, sr, subtype="PCM_16")
+        return len(a) / sr
     model = os.path.join(VOICE_DIR, voice + ".onnx")
     p = subprocess.run([sys.executable, "-m", "piper", "-m", model, "-f", out, "--length-scale", "0.92", "--sentence-silence", "0.05"],
                        input=text, capture_output=True, text=True)
