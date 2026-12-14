@@ -1,0 +1,24 @@
+{
+ "name": "turkey-not-turkey",
+ "voice": "kokoro:af_heart",
+ "hook_text": "Turkey isn't from Turkey",
+ "segments": [
+  {
+   "text": "Your Christmas turkey has nothing to do with Turkey.",
+   "clip": "3198159",
+   "start": 1
+  },
+  {
+   "text": "The bird's from North America. The English mixed it up with guinea fowl, brought in by Turkish merchants.",
+   "clip": "/tmp/clips/turkey-bird-crop.mp4",
+   "start": 1,
+   "source_pexels_id": "7294659",
+   "note": "cropped right-of-centre to keep head in frame"
+  },
+  {
+   "text": "The name just stuck. And in Turkey? It's called hindi, the Indian bird. So, turkey or ham this Christmas?",
+   "clip": "5791736",
+   "start": 1
+  }
+ ]
+}
