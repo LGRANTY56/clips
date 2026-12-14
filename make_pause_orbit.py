@@ -58,9 +58,21 @@ def main(spec_path, out):
     base.alpha_composite(glow.filter(ImageFilter.GaussianBlur(10)))
     base.alpha_composite(glow)
     d0 = ImageDraw.Draw(base)
-    y = 170
-    for ln in header.split("|"):
-        d0.text(((W - d0.textlength(ln, font=fh)) / 2, y), ln, font=fh, fill=(240, 240, 240)); y += 78
+    reveal = s.get("reveal")
+    if reveal:
+        rv = emoji(reveal, 300)
+        dim = rv.copy(); a = dim.split()[3]
+        g = Image.new("RGBA", rv.size, (70, 66, 72, 255)); g.putalpha(a)
+        base.alpha_composite(g, ((W - rv.size[0]) // 2, 210))
+        lit = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        halo = Image.new("RGBA", rv.size, (255, 200, 60, 255)); halo.putalpha(a)
+        lit.alpha_composite(halo, ((W - rv.size[0]) // 2, 210))
+        lit = lit.filter(ImageFilter.GaussianBlur(28))
+        lit.alpha_composite(rv, ((W - rv.size[0]) // 2, 210))
+    else:
+        y = 170
+        for ln in header.split("|"):
+            d0.text(((W - d0.textlength(ln, font=fh)) / 2, y), ln, font=fh, fill=(240, 240, 240)); y += 78
     wav = f"/tmp/po_{s.get('name','x')}.wav"
     make_soundtrack(wav, dur + 0.1, [], seed=s.get("name", "x"))
     tmp = out[:-4] + ".tmp.mp4"
@@ -74,6 +86,8 @@ def main(spec_path, out):
             t = T
         tt = min(t, end_at)
         img = base.copy()
+        if reveal and fi == hit:
+            img.alpha_composite(lit)
         d = ImageDraw.Draw(img)
         secs = int(tt); fr = int((tt - secs) * FPS)
         timer = f"{secs:02d}:{fr:02d}"
@@ -86,7 +100,7 @@ def main(spec_path, out):
             k = min(1.0, (t - end_at) / 0.3)
             img.alpha_composite(Image.new("RGBA", (W, H), (8, 8, 10, int(215 * k))))
             d = ImageDraw.Draw(img)
-            q = "Did you get it?"
+            q = s.get("end_question", "Did you get it?")
             d.text(((W - d.textlength(q, font=fh)) / 2, 900), q, font=fh, fill=(255, 255, 255, int(255 * k)))
             d.text(((W - d.textlength(handle, font=fh)) / 2, 1010), handle, font=fh, fill=(255, 200, 40, int(255 * k)))
         p.stdin.write(img.convert("RGB").tobytes())
