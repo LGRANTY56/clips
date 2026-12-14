@@ -228,7 +228,7 @@ def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide yo
                     scale = 1 + 0.35 * math.sin(min(1, ph * 3) * math.pi)
                     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
                     a = int(255 * min(1, (1 - ph) * 3))
-                    od.text((min(860, max(220, hp[0])), hp[1] - 120), "CHOMP!", font=font(int(70 + 30 * min(1, ph * 4))),
+                    od.text((min(790, max(260, hp[0])), hp[1] - 120), "CHOMP!", font=font(int(70 + 30 * min(1, ph * 4))),
                             fill=(255, 230, 60, a), anchor="mm", stroke_width=7, stroke_fill=(150, 20, 20, a))
                     im.alpha_composite(ov)
             elif t < hunt_end + exit_dur and t >= hunt_end:
