@@ -1,0 +1,18 @@
+{
+ "type": "find",
+ "args": {
+  "seed": "cookie",
+  "target": "🍪",
+  "name": "the Cookie",
+  "decoys": [
+   "🥯",
+   "🍩",
+   "🥮",
+   "🧇",
+   "🥞",
+   "🍘",
+   "🫓",
+   "🥧"
+  ]
+ }
+}

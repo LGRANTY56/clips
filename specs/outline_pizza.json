@@ -1,0 +1,20 @@
+{
+ "type": "outline",
+ "name": "outline-pizza",
+ "clip": "5794192",
+ "start": 2,
+ "emoji": "🍕",
+ "handle": "@thefoodfactsdaily",
+ "T": 4.2,
+ "duration": 10,
+ "banner": {
+  "text": "Comment PIZZA if you got it 🍕",
+  "y": 1560,
+  "until": 7.8
+ },
+ "voice": [
+  "Only one percent can pause at the right time.",
+  "Stop it when the pizza fits the outline perfectly.",
+  "Got it? Comment pizza if you did!"
+ ]
+}

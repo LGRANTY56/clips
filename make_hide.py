@@ -106,8 +106,8 @@ def base_map(title):
     d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], 28, fill="white", outline="black", width=5)
     for i, l in enumerate(lines):
         tail = None
-        if l.endswith(" 🍕"):
-            l, tail = l[:-2], "🍕"
+        if " " in l and not l.rsplit(" ", 1)[1].isascii():
+            l, tail = l.rsplit(" ", 1)
         lw = d.textlength(l, font=f) + (70 if tail else 0)
         d.text((W / 2 - lw / 2, y0 + 55 + 80 * i), l, font=f, fill="black", anchor="lm")
         if tail:
@@ -148,7 +148,7 @@ def path_len(pts):
 
 
 def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide your pizza 🍕", hunter="🐭",
-          handle="@thefoodfactsdaily", seed="hide"):
+          handle="@thefoodfactsdaily", seed="hide", thing="pizza", hunter_name="hungry mouse"):
     tmp = "/tmp/hide_" + seed; os.makedirs(tmp, exist_ok=True)
     survivors = [n for n in SPOTS if n not in order]
     COUNT = 5.0; SPEED = 520.0; SNIFF = 0.7; CHOMP = 0.9
@@ -279,7 +279,7 @@ def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide yo
         put(chomp, e[2], 0.55); put(chomp, e[2] + 0.18, 0.4)
         put(np.sin(2 * np.pi * 900 * tt[:1200] * (1 + tt[:1200] * 8)) * np.exp(-tt[:1200] * 30), e[1], 0.15)  # sniff squeak
     import soundfile as sf
-    lines = [(0.15, "Pick a number to hide your pizza. The hungry mouse is coming!"),
+    lines = [(0.15, f"Pick a number to hide your {thing}. The {hunter_name} is coming!"),
              (END + 0.4, "Only %s survived! Comment your number." % " and ".join(str(s) for s in survivors))]
     for t0, text in lines:
         dur = tts(text, "kokoro:af_heart", f"{tmp}/vo.wav")
@@ -303,4 +303,6 @@ if __name__ == "__main__":
         crumbs(im, *SPOTS[8], seed=8); paste_emoji(im, "🐭", 700, 1120, 110)
         im.convert("RGB").resize((540, 960)).save(sys.argv[1])
     else:
-        build(sys.argv[1])
+        import json
+        spec = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else {}
+        build(sys.argv[1], **spec)

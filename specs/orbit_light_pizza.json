@@ -1,0 +1,26 @@
+{
+ "type": "orbit",
+ "name": "orbit-apple-tomato",
+ "left": "🍏",
+ "right": "🍅",
+ "reveal": "🍕",
+ "T": 9.1,
+ "periods": [
+  1.3,
+  1.7
+ ],
+ "duration": 14,
+ "handle": "@thefoodfactsdaily",
+ "end_question": "Did you light it? Comment LIT",
+ "banner": {
+  "text": "Comment LIT if you did it 🔥",
+  "y": 1330,
+  "until": 11.5
+ },
+ "voice": [
+  "Only one percent can do this!",
+  "Pause at the perfect moment to light up the pizza!",
+  "Miss the timing, and it stays dark!",
+  "Did you light it? Comment lit!"
+ ]
+}

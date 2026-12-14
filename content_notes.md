@@ -2,6 +2,19 @@
 Updated weekly by the growth review. The posting task reads this before every post.
 Last review: 2026-12-11 (only 2.5 days of posting data so far, treat as early signals).
 
+## FORMAT CHANGE 15 Dec 2026 (user's instruction, overrides the sections below)
+The user wants ALL videos to be the interactive challenge / game formats (like the "pick a number", "find the hidden food" and "pause" videos), not fact reels.
+Make every video with ONE command: `python3 make_challenge.py specs/<new spec>.json out.mp4` (examples in specs/). Types:
+- "hide"  : pick-a-number hide game (make_hide.py). Vary the thing hidden (pizza, cookie, chips, doughnut, burger, cake...), the hunter (🐭 hungry mouse, 🐶 hungry puppy, 🐱, 🦝 raccoon, 🐻 bear, 🐷 pig — animals only, NO copyrighted characters, NO gore/horror), the order (8 of the 10 numbers get eaten) and seed. Always 2 survivors.
+- "find"  : "Only 1% can find X" hidden-object picture (make_find.py). One target emoji hidden among 5-8 look-alike decoys + 15-25 other foods. Add "voice": ["Only one percent can find the <X>. Comment where it is!"].
+- "outline" / "match" / "orbit" : pause challenges. Change the emojis, timing (T / win_step) and Pexels clip each time; keep the comment banner + voiceover (see specs). Exactly ONE winning frame.
+- "tier"  : food tier list with spicy opinions (make_tierlist.py), 10 items, intro "You won't agree with number X".
+Daily rotation (4 slots): 08:21 = "hide" game (it is also the day's single YouTube upload); 12:21 = "find"; 17:21 = a pause challenge (rotate outline → match → orbit); 20:21 = alternate "tier" and "find".
+Checks before posting: watch 3-4 stills (ffmpeg -ss) — nothing cut off at screen edges, find-target appears exactly once and isn't hidden under the title box, pause challenge's winning frame really matches. Never repeat the exact same foods+hunter combo (log every video in posted.md).
+Captions: short hook + a comment prompt ("Comment your number 👇", "Comment where it is 👀", "Comment LIT 🔥", "Screenshot it ✅") + 4-6 hashtags (#challenge #game #foodie #fyp + one specific). Shop link line at most once a day.
+Threads and Pinterest take images: use a still from the video (ffmpeg -ss mid-video -frames:v 1).
+Before making a new video, check queue.md for a queued post for this slot.
+
 ## Current direction (set by the user 2026-12-10)
 - ALL kinds of food facts from around the world: surprising origins, food science, myths, weird facts, food history, "you've been eating it wrong".
 - At least 1 post in 4 Italian-themed (shop products are Italian). Data so far says Italian posts get ~3x the views, so when unsure, pick the Italian topic.

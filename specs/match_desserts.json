@@ -1,0 +1,25 @@
+{
+ "type": "match",
+ "name": "match-foods",
+ "emojis": [
+  "🧁",
+  "🍦",
+  "🍔",
+  "🍓"
+ ],
+ "handle": "@thefoodfactsdaily",
+ "duration": 15,
+ "step": 0.5,
+ "win_step": 19,
+ "header": "ONLY 1% CAN PAUSE|WHEN THEY ALL MATCH",
+ "banner": {
+  "text": "Screenshot it & comment ✅",
+  "y": 1560,
+  "until": 12.5
+ },
+ "voice": [
+  "This is one of the hardest challenges in the world.",
+  "I challenge you to put the desserts and the burger back together.",
+  "If you match them all to their outlines, take a screenshot and post it in the comments."
+ ]
+}

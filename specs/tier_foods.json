@@ -1,0 +1,70 @@
+{
+ "name": "tier-foods",
+ "title": "RATING FOODS",
+ "voice": "kokoro:af_heart",
+ "intro": "Rating foods. You won't agree with number two.",
+ "outro": "So, where would you put sushi? Comment below.",
+ "items": [
+  {
+   "emoji": "🍕",
+   "name": "Pizza",
+   "tier": "S",
+   "line": "Pizza. Obviously S tier."
+  },
+  {
+   "emoji": "🍣",
+   "name": "Sushi",
+   "tier": "C",
+   "line": "Sushi. Honestly? C tier."
+  },
+  {
+   "emoji": "🍔",
+   "name": "Burgers",
+   "tier": "A",
+   "line": "Burgers. A tier."
+  },
+  {
+   "emoji": "🌮",
+   "name": "Tacos",
+   "tier": "S",
+   "line": "Tacos. S tier, no debate."
+  },
+  {
+   "emoji": "🥦",
+   "name": "Broccoli",
+   "tier": "E",
+   "line": "Broccoli. E tier."
+  },
+  {
+   "emoji": "🍍",
+   "name": "Pineapple",
+   "tier": "B",
+   "line": "Pineapple. B tier, but only off the pizza."
+  },
+  {
+   "emoji": "🫒",
+   "name": "Olives",
+   "tier": "F",
+   "line": "Olives. F tier. Fight me."
+  },
+  {
+   "emoji": "🍟",
+   "name": "Fries",
+   "tier": "A",
+   "line": "Fries. A tier."
+  },
+  {
+   "emoji": "🍫",
+   "name": "Chocolate",
+   "tier": "S",
+   "line": "Chocolate. S tier, obviously."
+  },
+  {
+   "emoji": "🥗",
+   "name": "Salad",
+   "tier": "D",
+   "line": "Salad. D tier. It's just leaves."
+  }
+ ],
+ "type": "tier"
+}

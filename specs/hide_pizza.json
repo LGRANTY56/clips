@@ -1,0 +1,20 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "hide",
+  "order": [
+   8,
+   3,
+   5,
+   10,
+   1,
+   7,
+   4,
+   6
+  ],
+  "title": "Pick a number to\nhide your pizza 🍕",
+  "hunter": "🐭",
+  "thing": "pizza",
+  "hunter_name": "hungry mouse"
+ }
+}
