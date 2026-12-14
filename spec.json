@@ -1,1 +1,5 @@
-{"name": "bolognese-myth", "voice": "kokoro:af_heart", "hook_text": "Bologna doesn't eat this", "segments": [{"text": "Order spaghetti bolognese in Bologna, and you'll get some very strange looks.", "clip": "6289336", "start": 0.3}, {"text": "There, the meat sauce is called ragù. It's served on fresh egg tagliatelle, wide ribbons that actually hold the sauce.", "clip": "5794192", "start": 3}, {"text": "Spaghetti bolognese took off abroad, not in Bologna. So, spaghetti or tagliatelle? Which team are you on?", "clip": "6289339", "start": 2}]}
+{"name":"garlic-bread-myth","voice":"kokoro:af_heart","hook_text":"Garlic bread isn't Italian",
+ "segments":[
+  {"text":"Garlic bread isn't Italian. Order it in Rome and they'll stare.","clip":"4109541","start":1},
+  {"text":"That buttery loaf was born in Italian-American kitchens. Italy has bruschetta: toast rubbed with garlic and olive oil.","clip":"6951469","start":1},
+  {"text":"No butter, no cheese. So, which team are you on: garlic bread or bruschetta?","clip":"11424271","start":1}]}
