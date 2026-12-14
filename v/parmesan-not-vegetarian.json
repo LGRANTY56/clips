@@ -1,0 +1,5 @@
+{"name":"parmesan-not-vegetarian","voice":"kokoro:af_heart","hook_text":"Parmesan isn't vegetarian",
+ "segments":[
+  {"text":"Bad news, veggies: real Parmesan isn't vegetarian.","clip":"3196601","start":1},
+  {"text":"Parmigiano Reggiano has to be made with calf rennet, an enzyme from a young calf's stomach. Those are the rules.","clip":"3189046","start":1.5},
+  {"text":"Veggie hard cheeses exist, but they can't call themselves Parmigiano. So, real Parmesan or veggie swap?","clip":"9021795","start":1}]}

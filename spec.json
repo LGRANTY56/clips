@@ -1,24 +1,5 @@
-{
- "name": "turkey-not-turkey",
- "voice": "kokoro:af_heart",
- "hook_text": "Turkey isn't from Turkey",
- "segments": [
-  {
-   "text": "Your Christmas turkey has nothing to do with Turkey.",
-   "clip": "3198159",
-   "start": 1
-  },
-  {
-   "text": "The bird's from North America. The English mixed it up with guinea fowl, brought in by Turkish merchants.",
-   "clip": "/tmp/clips/turkey-bird-crop.mp4",
-   "start": 1,
-   "source_pexels_id": "7294659",
-   "note": "cropped right-of-centre to keep head in frame"
-  },
-  {
-   "text": "The name just stuck. And in Turkey? It's called hindi, the Indian bird. So, turkey or ham this Christmas?",
-   "clip": "5791736",
-   "start": 1
-  }
- ]
-}
+{"name":"parmesan-not-vegetarian","voice":"kokoro:af_heart","hook_text":"Parmesan isn't vegetarian",
+ "segments":[
+  {"text":"Bad news, veggies: real Parmesan isn't vegetarian.","clip":"3196601","start":1},
+  {"text":"Parmigiano Reggiano has to be made with calf rennet, an enzyme from a young calf's stomach. Those are the rules.","clip":"3189046","start":1.5},
+  {"text":"Veggie hard cheeses exist, but they can't call themselves Parmigiano. So, real Parmesan or veggie swap?","clip":"9021795","start":1}]}
