@@ -161,3 +161,60 @@ def make_soundtrack(path, duration, transitions=(), seed="food-facts"):
 if __name__ == "__main__":
     import sys
     make_soundtrack(sys.argv[1], float(sys.argv[2]) if len(sys.argv) > 2 else 17.0, (3.6, 7.6, 11.6, 14.5), sys.argv[3] if len(sys.argv) > 3 else "test")
+
+
+def _saw(freq, dur, harmonics=12):
+    n = int(dur * SR); t = np.arange(n) / SR
+    s = np.zeros(n)
+    for k in range(1, harmonics + 1):
+        s += ((-1) ** (k + 1)) * np.sin(2 * np.pi * freq * k * t) / k
+    return s * (2 / np.pi)
+
+
+def make_tension(path, duration, seed="challenge"):
+    """Tense, driving electronic track for challenge videos: minor key, pulsing bass, 4-on-the-floor."""
+    h = int(hashlib.md5(str(seed).encode()).hexdigest(), 16)
+    rng = np.random.default_rng(h % (2 ** 32))
+    bpm = 124 + h % 8
+    beat = 60.0 / bpm
+    root = 55.0 * 2 ** ((h % 5) / 12)  # A1..C#2
+    prog = [0, 8, 3, 10]  # i  VI  III  VII (minor)
+    n = int(duration * SR)
+    bass = np.zeros(n); pad = np.zeros(n); drums = np.zeros(n)
+    t = 0.0; b = 0
+    env8 = None
+    while t < duration:
+        bar = b // 4; r = prog[bar % 4]
+        # pulsing 8th-note bass
+        for half in (0, 1):
+            f = root * 2 ** (r / 12) * (2 if half else 1)
+            note = _saw(f, beat / 2 * 0.9, 8)
+            e = np.exp(-np.arange(len(note)) / SR * 9)
+            _add(bass, note * e, t + half * beat / 2, 0.32)
+        # pad chord on each bar
+        if b % 4 == 0:
+            for semi in (0, 3, 7):
+                f = root * 4 * 2 ** ((r + semi) / 12)
+                d = beat * 4
+                tt = np.arange(int(d * SR)) / SR
+                env = np.minimum(1, tt / 0.4) * np.minimum(1, (d - tt) / 0.5)
+                _add(pad, np.sin(2 * np.pi * f * tt) * env * 0.5 + 0.25 * np.sin(2 * np.pi * f * 1.005 * tt) * env, t, 0.09)
+        # drums: kick every beat, clap on 2 & 4, 16th hats
+        _add(drums, _kick(), t, 0.75)
+        if b % 2 == 1:
+            _add(drums, _hat(rng, 0.12) * 1.5, t, 0.22)
+        for q in range(4):
+            _add(drums, _hat(rng, 0.03), t + q * beat / 4, 0.07 if q % 2 else 0.04)
+        b += 1; t += beat
+    mix = bass + pad + drums
+    # riser over the last 2 seconds
+    rl = int(min(2.0, duration / 3) * SR)
+    noise = rng.uniform(-1, 1, rl) * np.linspace(0, 1, rl) ** 2 * 0.08
+    mix[-rl:] += noise
+    fo = int(0.6 * SR); mix[-fo:] *= np.linspace(1, 0, fo)
+    mix = np.tanh(mix * 1.3); mix = mix / (np.max(np.abs(mix)) + 1e-9) * 0.75
+    d = int(0.006 * SR)
+    st = np.stack([mix, np.concatenate((np.zeros(d), mix[:-d]))], axis=1)
+    with wave.open(path, "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((st * 32767).astype(np.int16).tobytes())
+    return path
