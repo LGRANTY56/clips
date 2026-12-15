@@ -2,6 +2,15 @@
 Updated weekly by the growth review. The posting task reads this before every post.
 Last review: 2026-12-11 (only 2.5 days of posting data so far, treat as early signals).
 
+## THEME UPDATE 15 Dec 2026 23:18 (user's instruction): NOT just food
+The 63K followers came from funny TV-clip comedy, not food. Make the games broad, fun entertainment for a general audience. Mix of themes per day: at most 1 in 4 food-themed; the rest from:
+- animals (find the 🐼 among 🐨🐻🐨, pause the 🐸 into its outline, "hide your hamster 🐹" from a sneaky 🐍/🦊/🐱)
+- emoji faces & feelings (find the one 😐 among 😑😶🫥, find 🙃 among 🙂)
+- everyday stuff ("hide your phone 📱 / your money 💰 / your games console 🎮 / your chocolate 🍫" from a 👶 baby, 🐶 puppy, 🐒 cheeky monkey; find the 🔑 among 🗝️🔧🔩)
+- Christmas/winter until 6 Jan (find the 🎁 among 📦🧧, hide your presents 🎁 from the 🦌 reindeer, rate Christmas things tier list)
+- tier lists of fun non-controversial topics: snacks, pets, school dinners, chores, holidays, Christmas presents, sports, sweets (never real people, brands-as-insults, politics)
+Captions: drop #foodie on non-food videos; use #challenge #game #fyp #brainteaser + 1 topical tag. Shop line only on food-themed videos.
+
 ## FORMAT CHANGE 15 Dec 2026 (user's instruction, overrides the sections below)
 The user wants ALL videos to be the interactive challenge / game formats (like the "pick a number", "find the hidden food" and "pause" videos), not fact reels.
 Make every video with ONE command: `python3 make_challenge.py specs/<new spec>.json out.mp4` (examples in specs/). Types:
