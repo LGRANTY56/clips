@@ -1,0 +1,10 @@
+{
+ "type": "find",
+ "voice": ["Only one percent can find the strawberry. Comment where it is!"],
+ "args": {
+  "seed": "strawberry-1215",
+  "target": "🍓",
+  "name": "the Strawberry",
+  "decoys": ["🍒", "🍎", "🍅", "🌶️", "🫑", "🍉", "🥩"]
+ }
+}
