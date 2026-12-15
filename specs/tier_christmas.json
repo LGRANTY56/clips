@@ -1,0 +1,20 @@
+{
+ "name": "tier-christmas",
+ "type": "tier",
+ "title": "RATING XMAS FOODS",
+ "voice": "kokoro:af_heart",
+ "intro": "Rating Christmas foods. You won't agree with number two.",
+ "outro": "So, turkey or no turkey? Comment below.",
+ "items": [
+  {"emoji": "🥔", "name": "Roast potatoes", "tier": "S", "line": "Roast potatoes. S tier, no debate."},
+  {"emoji": "🍗", "name": "Turkey", "tier": "D", "line": "Turkey. D tier. It's always dry."},
+  {"emoji": "🌭", "name": "Pigs in blankets", "tier": "S", "line": "Pigs in blankets. S tier."},
+  {"emoji": "🥬", "name": "Brussels sprouts", "tier": "B", "line": "Sprouts. B tier, if you roast them."},
+  {"emoji": "🥧", "name": "Mince pies", "tier": "C", "line": "Mince pies. C tier."},
+  {"emoji": "🍞", "name": "Panettone", "tier": "A", "line": "Panettone. A tier, easily."},
+  {"emoji": "🥛", "name": "Eggnog", "tier": "F", "line": "Eggnog. F tier. Fight me."},
+  {"emoji": "🧀", "name": "Cheese board", "tier": "A", "line": "Cheese board. A tier."},
+  {"emoji": "🍪", "name": "Gingerbread", "tier": "B", "line": "Gingerbread. B tier."},
+  {"emoji": "🍫", "name": "Chocolate", "tier": "S", "line": "Chocolate. S tier, obviously."}
+ ]
+}
