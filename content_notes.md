@@ -2,6 +2,15 @@
 Updated weekly by the growth review. The posting task reads this before every post.
 Last review: 2026-12-11 (only 2.5 days of posting data so far, treat as early signals).
 
+## RETENTION DATA 15 Dec 2026 23:25 (Instagram avg watch time / skip rate / interactions) -> ROTATION NOW
+- Pick-a-number hide game (pizza, 45s): avg watch 14.9s, skip 50%, 16 interactions, 1,423 views in <1 day. BEST BY FAR (3x the watch time of anything else).
+- Find-it: strawberry 7.4s / skip 50%; cookie 4.4s / skip 66%.
+- Fact reels (old): best pepperoni 8.5s, pasta-oil 6.8s (5,496 views); most 3-4s, skip 65-75%.
+- Tier list: 4.7s (242 views, early).
+- Pause challenges: WORST, 2.8-4.3s, skip 57-79%. DROP them from the rotation.
+Rotation from 16 Dec: 08:21 hide game | 12:21 find-it | 17:21 hide game (different theme/hunter from the morning) | 20:21 EXPERIMENT (formats with a payoff at the END, e.g. elimination games, "which one survives", quiz with reveal, would-you-rather with vote countdown).
+Retention rules for every video: something moving and the question on screen in frame 1 (no static/empty opening); tell viewers why to stay ("only 2 survive", "answer at the end"); an event every 2-3 seconds; the payoff/answer only at the very end; end card asks for a comment. Aim for skip rate under 50%.
+
 ## GOAL (user, 15 Dec 2026 23:19): MAXIMUM VIEWS AND FOLLOWERS. Nothing else is fixed.
 Formats are not sacred: the weekly review ranks every format/theme by average views, shares and follower gain per post and re-weights the daily rotation below toward the winners (best format gets 2 of 4 slots). Slot 20:21 is the EXPERIMENT slot: try one new original format at least 3 times a week (ideas: "would you rather" with a 3-second vote, "guess the emoji phrase", "spot the difference", "only 1% notice the mistake", satisfying loop/ASMR-style animations, "rate my…" countdown, quiz with 3 answers and a reveal, "which door would you pick"). A format that beats the average stays; one that's clearly worse after 3 tries is dropped.
 Hard limits whatever the data says: original content only (no reposted TV/stream/other creators' clips), no real people/celebrities, no copyrighted characters or brands, no gore/shock, nothing misleading.
