@@ -117,7 +117,10 @@ def main(spec_path, out):
     ec = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ec)
     d.text((W / 2, 880), prompt, font=F(70), fill="white", anchor="mm")
     d.text((W / 2, 990), handle, font=F(48), fill=(255, 205, 130), anchor="mm"); ec.save(f"{tmp}/end.png")
-    make_soundtrack(f"{tmp}/m.wav", total + 0.3, [], s.get("seed", "rate"))
+    if s.get("music", True):
+        make_soundtrack(f"{tmp}/m.wav", total + 0.3, [], s.get("seed", "rate"))
+    else:  # voice only, so the user can add their own sound in the Instagram/TikTok app
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", str(total + 0.3), f"{tmp}/m.wav"], check=True)
     ys = [1500, 400, 1700, 1400]
     fc = ["[0:v]format=rgba,loop=-1:1,trim=duration=%.2f,setpts=N/FRAME_RATE/TB,zoompan=z='1+0.00012*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=%dx%d:fps=%d[b]" % (total, W, H, FPS)]
     last = "b"
@@ -137,7 +140,7 @@ def main(spec_path, out):
     if s.get("voice"):
         sh([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "add_voiceover.py"), cur, f"{tmp}/vo.mp4"] + s["voice"])
         cur = f"{tmp}/vo.mp4"
-    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", cur, "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100",
+    sh(["ffmpeg", "-y", "-loglevel", "error", "-i", cur, "-c:v", "copy", "-af", ("loudnorm=I=-14:TP=-1.5:LRA=11" if s.get("music", True) else "volume=1.6,loudnorm=I=-11:TP=-1:LRA=7"), "-ar", "44100",
         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out + ".tmp.mp4"])
     os.replace(out + ".tmp.mp4", out); print("done", out)
 
