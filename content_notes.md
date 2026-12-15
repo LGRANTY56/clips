@@ -9,6 +9,7 @@ Last review: 2026-12-11 (only 2.5 days of posting data so far, treat as early si
 - Tier list: 4.7s (242 views, early).
 - Pause challenges: WORST, 2.8-4.3s, skip 57-79%. DROP them from the rotation.
 Rotation from 16 Dec: 08:21 hide game | 12:21 find-it | 17:21 hide game (different theme/hunter from the morning) | 20:21 EXPERIMENT (formats with a payoff at the END, e.g. elimination games, "which one survives", quiz with reveal, would-you-rather with vote countdown).
+Experiment ready to use (15 Dec): "what's the right amount?" poll, `python3 make_rate.py specs/rate_<x>.json v/<x>.mp4` (kinds: toast, tea; 12s loop, 5 numbered levels, 'Comment your number'). New kinds can be added to make_rate.py (e.g. ketchup on chips, sugar in tea, butter on toast, gravy on roast). Test it 3 times in the 20:21 slot.
 Retention rules for every video: something moving and the question on screen in frame 1 (no static/empty opening); tell viewers why to stay ("only 2 survive", "answer at the end"); an event every 2-3 seconds; the payoff/answer only at the very end; end card asks for a comment. Aim for skip rate under 50%.
 
 ## GOAL (user, 15 Dec 2026 23:19): MAXIMUM VIEWS AND FOLLOWERS. Nothing else is fixed.
