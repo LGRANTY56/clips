@@ -2,6 +2,10 @@
 Updated weekly by the growth review. The posting task reads this before every post.
 Last review: 2026-12-11 (only 2.5 days of posting data so far, treat as early signals).
 
+## GOAL (user, 15 Dec 2026 23:19): MAXIMUM VIEWS AND FOLLOWERS. Nothing else is fixed.
+Formats are not sacred: the weekly review ranks every format/theme by average views, shares and follower gain per post and re-weights the daily rotation below toward the winners (best format gets 2 of 4 slots). Slot 20:21 is the EXPERIMENT slot: try one new original format at least 3 times a week (ideas: "would you rather" with a 3-second vote, "guess the emoji phrase", "spot the difference", "only 1% notice the mistake", satisfying loop/ASMR-style animations, "rate my…" countdown, quiz with 3 answers and a reveal, "which door would you pick"). A format that beats the average stays; one that's clearly worse after 3 tries is dropped.
+Hard limits whatever the data says: original content only (no reposted TV/stream/other creators' clips), no real people/celebrities, no copyrighted characters or brands, no gore/shock, nothing misleading.
+
 ## THEME UPDATE 15 Dec 2026 23:18 (user's instruction): NOT just food
 The 63K followers came from funny TV-clip comedy, not food. Make the games broad, fun entertainment for a general audience. Mix of themes per day: at most 1 in 4 food-themed; the rest from:
 - animals (find the 🐼 among 🐨🐻🐨, pause the 🐸 into its outline, "hide your hamster 🐹" from a sneaky 🐍/🦊/🐱)
