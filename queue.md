@@ -1,7 +1,7 @@
 # Post queue (checked by the posting task at the start of every run)
 Post the FIRST unposted entry whose slot has arrived INSTEAD of making a new video, then mark it [x] here.
 
-- [ ] 2026-12-15 08:21 slot (user asked for this one to go out on 15 Dec on ALL platforms incl. YouTube)
+- [x] 2026-12-15 08:21 slot (user asked for this one to go out on 15 Dec on ALL platforms incl. YouTube)
   video: https://lgranty56.github.io/clips/v/hide-pizza-game.mp4   still: https://lgranty56.github.io/clips/v/hide-pizza-game.jpg
   Instagram/Facebook caption: Pick a number to hide your pizza 🍕🐭 The hungry mouse is coming… did yours survive? Comment your number 👇  #pickanumber #game #challenge #pizza #foodie
   YouTube title: Pick a number to hide your pizza 🍕 #shorts
