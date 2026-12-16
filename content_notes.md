@@ -1,3 +1,11 @@
+## ROTATION FROM 17 Dec 2026 (user: "any random theme, just whatever gets the most views") — OVERRIDES EVERYTHING BELOW
+Instagram views per post so far: real-footage voiceover reels with a bold claim = the top 3 ever (pasta oil 5,496; pepperoni 3,004; strawberries 2,276). Hide game 1,473-1,650. Find-it 685-1,294. Toast poll 45-868, pause 895, tier list 357. So:
+- 08:21, 12:21, 20:21 = REAL-FOOTAGE REEL (make_reel.py, see the posting task's REEL steps) on ANY broad topic, not just food: "you've been doing it wrong", "this sounds fake but it's true", "nobody tells you this", myths everyone believes. Topic pool: everyday life hacks, animals, the human body, space, history, money, phones/tech habits, sleep, school, sport, food. Pick topics with a strong either/or comment question. Facts must be TRUE (verify with a web search).
+- 17:21 = pick-a-number HIDE GAME (make_challenge.py, type "hide"), varying the hidden thing and hunter.
+- Dropped: find-it, toast/right-amount poll, pause challenges, tier lists (all below average).
+Hook rules: first 1-2 words must be a shock or a "you" ("Stop", "You've", "Nobody", "This is illegal in..."); footage moving from frame 1; 15-25s total; captions big; end on the question.
+The weekly review keeps ranking by views and may swap these.
+
 # Content notes for Food Facts Daily (Instagram, YouTube, Facebook, Threads, Pinterest)
 Updated weekly by the growth review. The posting task reads this before every post.
 Last review: 2026-12-11 (only 2.5 days of posting data so far, treat as early signals).
