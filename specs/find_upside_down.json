@@ -1,0 +1,12 @@
+{
+ "type": "find",
+ "voice": ["Only one percent can find the upside down face. Comment where it is!"],
+ "args": {
+  "seed": "upside-1216",
+  "target": "🙃",
+  "name": "Upside-Down Face",
+  "decoys": ["🙂", "😊", "😀", "😃", "😌", "😄"],
+  "others": ["😂", "🤣", "😍", "😎", "🤓", "😜", "🤪", "😴", "🥳", "🤩", "😇", "🤔", "😬", "😱", "🥶", "🤠", "😋", "😏", "🥰", "😅"],
+  "prompt": "Found it? Comment where 👇"
+ }
+}
