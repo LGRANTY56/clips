@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "phone-monkey",
+  "order": [2, 7, 10, 5, 1, 8, 4, 9],
+  "title": "Pick a number to\nhide your phone 📱",
+  "hunter": "🐒",
+  "thing": "phone",
+  "hunter_name": "cheeky monkey",
+  "action": "GRABBED!",
+  "mess": "paper",
+  "intro": "Pick a number to hide your phone. A cheeky monkey is coming, and only two phones will survive!",
+  "outro": "Only 3 and 6 survived! Comment your number."
+ }
+}
