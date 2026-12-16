@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "presents-raccoon",
+  "order": [9, 1, 4, 10, 6, 2, 3, 7],
+  "title": "Pick a number to\nhide your presents 🎁",
+  "hunter": "🦝",
+  "thing": "presents",
+  "hunter_name": "sneaky raccoon",
+  "action": "SNATCHED!",
+  "mess": "paper",
+  "intro": "Pick a number to hide your Christmas presents. A sneaky raccoon is coming, and only two will survive!",
+  "outro": "Only 5 and 8 survived! Comment your number."
+ }
+}

@@ -126,6 +126,24 @@ def crumbs(img, x, y, seed):
     img.alpha_composite(lay)
 
 
+def paper(img, x, y, seed):
+    """torn wrapping-paper scraps + ribbon (for non-food things that get snatched)"""
+    rnd = random.Random(seed)
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    cols = [(210, 40, 50), (30, 140, 70), (240, 200, 60), (250, 250, 250), (40, 90, 200)]
+    for _ in range(18):
+        a = rnd.uniform(0, 2 * math.pi); r = rnd.uniform(8, 62)
+        cx, cy = x + math.cos(a) * r, y + math.sin(a) * r; s = rnd.uniform(9, 20)
+        pts = [(cx + math.cos(b) * s * rnd.uniform(0.5, 1.2), cy + math.sin(b) * s * rnd.uniform(0.5, 1.2))
+               for b in [rnd.uniform(0, 6.28) for _ in range(4)]]
+        pts.sort(key=lambda q: math.atan2(q[1] - cy, q[0] - cx))
+        d.polygon(pts, fill=rnd.choice(cols), outline=(60, 30, 30))
+    for k in range(2):
+        a0 = rnd.uniform(0, 6.28)
+        d.arc([x - 40 + k * 10, y - 34, x + 30 + k * 10, y + 30], math.degrees(a0), math.degrees(a0) + 150, fill=(255, 215, 60), width=7)
+    img.alpha_composite(lay)
+
+
 def route(a, b):
     """mouse walks via the hall: a -> hall at a.y -> hall at b.y -> b"""
     return [a, (HALL_X, a[1]), (HALL_X, b[1]), b]
@@ -148,7 +166,8 @@ def path_len(pts):
 
 
 def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide your pizza 🍕", hunter="🐭",
-          handle="@thefoodfactsdaily", seed="hide", thing="pizza", hunter_name="hungry mouse"):
+          handle="@thefoodfactsdaily", seed="hide", thing="pizza", hunter_name="hungry mouse",
+          action="CHOMP!", mess="crumbs", intro=None, outro=None):
     tmp = "/tmp/hide_" + seed; os.makedirs(tmp, exist_ok=True)
     survivors = [n for n in SPOTS if n not in order]
     COUNT = 5.0; SPEED = 520.0; SNIFF = 0.7; CHOMP = 0.9
@@ -181,7 +200,7 @@ def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide yo
     eaten = []
     states.append(with_numbers(cur, eaten))
     for i, n in enumerate(order):
-        crumbs(cur, *SPOTS[n], seed=n); eaten.append(n)
+        (paper if mess == "paper" else crumbs)(cur, *SPOTS[n], seed=n); eaten.append(n)
         states.append(with_numbers(cur, eaten))
 
     end_card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(end_card)
@@ -228,7 +247,8 @@ def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide yo
                     scale = 1 + 0.35 * math.sin(min(1, ph * 3) * math.pi)
                     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
                     a = int(255 * min(1, (1 - ph) * 3))
-                    od.text((min(790, max(260, hp[0])), hp[1] - 120), "CHOMP!", font=font(int(70 + 30 * min(1, ph * 4))),
+                    af = font(int(70 + 30 * min(1, ph * 4))); hw = od.textlength(action, font=af) / 2 + 40
+                    od.text((min(W - hw, max(hw, hp[0])), hp[1] - 120), action, font=af,
                             fill=(255, 230, 60, a), anchor="mm", stroke_width=7, stroke_fill=(150, 20, 20, a))
                     im.alpha_composite(ov)
             elif t < hunt_end + exit_dur and t >= hunt_end:
@@ -279,8 +299,8 @@ def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide yo
         put(chomp, e[2], 0.55); put(chomp, e[2] + 0.18, 0.4)
         put(np.sin(2 * np.pi * 900 * tt[:1200] * (1 + tt[:1200] * 8)) * np.exp(-tt[:1200] * 30), e[1], 0.15)  # sniff squeak
     import soundfile as sf
-    lines = [(0.15, f"Pick a number to hide your {thing}. The {hunter_name} is coming!"),
-             (END + 0.4, "Only %s survived! Comment your number." % " and ".join(str(s) for s in survivors))]
+    lines = [(0.15, intro or f"Pick a number to hide your {thing}. The {hunter_name} is coming!"),
+             (END + 0.4, outro or "Only %s survived! Comment your number." % " and ".join(str(s) for s in survivors))]
     for t0, text in lines:
         dur = tts(text, "kokoro:af_heart", f"{tmp}/vo.wav")
         a, sr = sf.read(f"{tmp}/vo.wav", dtype="float32")
