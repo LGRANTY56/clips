@@ -186,7 +186,7 @@ def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide yo
     base = base_map(title)
     wm = Image.new("RGBA", (W, 60), (0, 0, 0, 0))
     ImageDraw.Draw(wm).text((W / 2, 30), handle, font=font(32), fill=(255, 255, 255, 150), anchor="mm")
-    wm_spots = [(0, 1745), (0, 260), (0, 1780)]
+    wm_spots = [(0, 1745), (0, 70), (0, 1780)]
 
     # pre-render map states (after k chomps)
     states = []
