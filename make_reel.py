@@ -9,7 +9,8 @@ spec = {
      {"text": "What the voiceover says.", "clip": "path/or/pexels-id", "start": 1.0},
      ...
   ],
-  "hook_text": "optional big title shown for the first ~1.8s"
+  "hook_text": "optional big title shown for the first ~1.8s",
+  "hook_y": 300, "end_text": "optional question held for the last 2.5s", "end_y": 200
 }
 Clips: a local .mp4 path, or a Pexels video id (downloaded from videos.pexels.com).
 """
@@ -167,7 +168,12 @@ def main(spec_path, out):
     if hook:
         hp = os.path.join(work, "hook.png"); draw_caption(hook, hp, size=110, highlight=True)
         inputs += ["-i", hp]
-        filters.append(f"{last}[{k}:v]overlay=0:300:enable='between(t,0,{min(1.8, total):.2f})'[v{k}]"); last = f"[v{k}]"; k += 1
+        filters.append(f"{last}[{k}:v]overlay=0:{int(spec.get('hook_y', 300))}:enable='between(t,0,{min(1.8, total):.2f})'[v{k}]"); last = f"[v{k}]"; k += 1
+    end = spec.get("end_text")  # optional question held on screen for the last 2.5s
+    if end:
+        ep = os.path.join(work, "end.png"); draw_caption(end, ep, size=110, highlight=True)
+        inputs += ["-i", ep]
+        filters.append(f"{last}[{k}:v]overlay=0:{int(spec.get('end_y', 200))}:enable='gte(t,{max(0, total - 2.5):.2f})'[v{k}]"); last = f"[v{k}]"; k += 1
     for j, (a, b, txt) in enumerate(caps):
         cp = os.path.join(work, f"cap{j}.png")
         draw_caption(txt, cp, highlight=(j % 3 == 0))
