@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "money-fox",
+  "order": [8, 3, 10, 5, 2, 9, 4, 7],
+  "title": "Pick a number to hide\nyour Christmas money 💰",
+  "hunter": "🦊",
+  "thing": "Christmas money",
+  "hunter_name": "sly fox",
+  "action": "SWIPED!",
+  "mess": "paper",
+  "intro": "Pick a number to hide your Christmas money. A sly fox is coming, and only two money bags will survive!",
+  "outro": "Only 1 and 6 survived! Comment your number."
+ }
+}
