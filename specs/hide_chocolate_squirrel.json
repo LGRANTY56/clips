@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "chocolate-squirrel",
+  "order": [5, 9, 2, 7, 1, 8, 4, 6],
+  "title": "Pick a number to hide\nyour Christmas chocolate 🍫",
+  "hunter": "🐿️",
+  "thing": "chocolate",
+  "hunter_name": "sneaky squirrel",
+  "action": "MUNCHED!",
+  "mess": "crumbs",
+  "intro": "Pick a number to hide your Christmas chocolate. A sneaky squirrel is coming, and only two bars will survive!",
+  "outro": "Only 3 and 10 survived! Comment your number."
+ }
+}
