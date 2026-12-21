@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "snowman-rabbit",
+  "order": [4, 9, 1, 6, 10, 3, 7, 5],
+  "title": "Pick a number to hide\nyour snowman ⛄",
+  "hunter": "🐰",
+  "thing": "snowman",
+  "hunter_name": "hungry rabbit",
+  "action": "NOSE GONE!",
+  "mess": "paper",
+  "intro": "Pick a number to hide your snowman. A hungry rabbit wants his carrot nose, and only two snowmen will survive!",
+  "outro": "Only 2 and 8 survived! Comment your number."
+ }
+}
