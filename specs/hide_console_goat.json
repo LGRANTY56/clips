@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "console-goat",
+  "order": [7, 2, 8, 4, 10, 1, 6, 3],
+  "title": "Pick a number to hide\nyour new console 🎮",
+  "hunter": "🐐",
+  "thing": "games console",
+  "hunter_name": "greedy goat",
+  "action": "CHEWED!",
+  "mess": "paper",
+  "intro": "Pick a number to hide your new games console. A greedy goat eats everything, and only two consoles will survive!",
+  "outro": "Only 5 and 9 survived! Comment your number."
+ }
+}
