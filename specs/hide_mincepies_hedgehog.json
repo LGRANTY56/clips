@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "mincepies-hedgehog",
+  "order": [9, 4, 1, 7, 10, 3, 8, 5],
+  "title": "Pick a number to hide\nyour mince pies 🥧",
+  "hunter": "🦔",
+  "thing": "mince pies",
+  "hunter_name": "hungry hedgehog",
+  "action": "GULPED!",
+  "mess": "crumbs",
+  "intro": "Pick a number to hide your Christmas mince pies. A hungry hedgehog is sniffing them out, and only two will survive!",
+  "outro": "Only 2 and 6 survived! Comment your number."
+ }
+}
