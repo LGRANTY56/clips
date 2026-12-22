@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "sweets-pig",
+  "order": [1, 6, 10, 3, 8, 2, 9, 5],
+  "title": "Pick a number to hide\nyour Christmas sweets 🍬",
+  "hunter": "🐷",
+  "thing": "Christmas sweets",
+  "hunter_name": "greedy pig",
+  "action": "OINK!",
+  "mess": "crumbs",
+  "intro": "Pick a number to hide your Christmas sweets. A greedy pig is sniffing them out, and only two will survive!",
+  "outro": "Only 4 and 7 survived! Comment your number."
+ }
+}
