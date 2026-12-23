@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "cake-penguin",
+  "order": [10, 5, 1, 7, 4, 9, 2, 6],
+  "title": "Pick a number to hide\nyour Christmas cake 🍰",
+  "hunter": "🐧",
+  "thing": "Christmas cake",
+  "hunter_name": "greedy penguin",
+  "action": "NOM NOM!",
+  "mess": "crumbs",
+  "intro": "Pick a number to hide your Christmas cake. A greedy penguin is coming, and only two cakes will survive!",
+  "outro": "Only 3 and 8 survived! Comment your number."
+ }
+}
