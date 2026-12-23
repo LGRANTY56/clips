@@ -1,0 +1,24 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "remote-parrot",
+  "order": [
+   5,
+   10,
+   2,
+   8,
+   3,
+   9,
+   1,
+   6
+  ],
+  "title": "Pick a number to hide\nyour Christmas TV remote 📺",
+  "hunter": "🦜",
+  "thing": "TV remote",
+  "hunter_name": "sneaky parrot",
+  "action": "SQUAWK!",
+  "mess": "paper",
+  "intro": "Pick a number to hide your TV remote before the Christmas film. A sneaky parrot is hunting, and only two will survive!",
+  "outro": "Only 4 and 7 survived! Comment your number."
+ }
+}
