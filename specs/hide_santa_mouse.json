@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "santa-mouse",
+  "order": [3, 8, 1, 6, 9, 2, 7, 4],
+  "title": "Pick a number to hide\nSanta's milk & cookies 🥛",
+  "hunter": "🐭",
+  "thing": "Santa's milk and cookies",
+  "hunter_name": "sneaky mouse",
+  "action": "SLURP!",
+  "mess": "crumbs",
+  "intro": "Pick a number to hide Santa's milk and cookies. A sneaky mouse is coming tonight, and only two plates will survive!",
+  "outro": "Only 5 and 10 survived! Santa says thank you. Comment your number."
+ }
+}
