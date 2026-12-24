@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "carrots-horse",
+  "order": [7, 1, 10, 4, 8, 2, 6, 5],
+  "title": "Pick a number to hide\nthe reindeer's carrots 🥕",
+  "hunter": "🐴",
+  "thing": "carrots",
+  "hunter_name": "hungry horse",
+  "action": "CRUNCH!",
+  "mess": "crumbs",
+  "intro": "Pick a number to hide the reindeer's carrots before Santa lands tonight. A hungry horse is hunting, and only two will survive!",
+  "outro": "Only 3 and 9 survived! Comment your number."
+ }
+}
