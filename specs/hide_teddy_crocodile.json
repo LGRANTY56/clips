@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "teddy-crocodile",
+  "order": [7, 3, 10, 1, 6, 9, 4, 8],
+  "title": "Pick a number to hide\nyour new Christmas teddy 🧸",
+  "hunter": "🐊",
+  "thing": "Christmas teddy",
+  "hunter_name": "hungry crocodile",
+  "action": "SNAP!",
+  "mess": "paper",
+  "intro": "Pick a number to hide your new Christmas teddy. A hungry crocodile is creeping through the house, and only two teddies will survive!",
+  "outro": "Only 2 and 5 survived! Comment your number."
+ }
+}
