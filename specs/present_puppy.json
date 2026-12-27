@@ -1,0 +1,22 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "present-puppy",
+  "order": [4, 9, 1, 7, 3, 10, 6, 2, 8, 5],
+  "title": "Pick a number to open\nyour Christmas present 🎁",
+  "hunter": "🐶",
+  "thing": "present",
+  "hunter_name": "cheeky puppy",
+  "action": "RIP!",
+  "mess": "paper",
+  "speed": 640,
+  "reveals": {"4": ["🪨", "COAL"], "9": ["🧦", "SOCKS"], "1": ["🥔", "A POTATO"], "7": ["🧻", "LOO ROLL"],
+              "3": ["🧅", "AN ONION"], "10": ["🪥", "TOOTHBRUSH"], "6": ["🍋", "A LEMON"], "2": ["🧽", "SPONGE"],
+              "8": ["🥄", "A SPOON"], "5": ["💰", "JACKPOT"]},
+  "end_top": "The JACKPOT was",
+  "end_big": "5",
+  "end_sub": "What did you get?",
+  "intro": "Pick a number to open your Christmas present. A cheeky puppy is ripping them open, and only one box has the jackpot!",
+  "outro": "Number 5 got the jackpot! What did you get? Comment your number."
+ }
+}

@@ -167,10 +167,16 @@ def path_len(pts):
 
 def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide your pizza 🍕", hunter="🐭",
           handle="@thefoodfactsdaily", seed="hide", thing="pizza", hunter_name="hungry mouse",
-          action="CHOMP!", mess="crumbs", intro=None, outro=None):
+          action="CHOMP!", mess="crumbs", intro=None, outro=None,
+          reveals=None, box="🎁", end_top=None, end_big=None, end_sub=None, speed=None):
+    """reveals (optional, 'pick a present' variant): {"<n>": ["<emoji>", "LABEL"], ...}: each visited box is
+    drawn as `box`, then opens to show its emoji + label (the label replaces `action`). end_* override the end card."""
     tmp = "/tmp/hide_" + seed; os.makedirs(tmp, exist_ok=True)
     survivors = [n for n in SPOTS if n not in order]
-    COUNT = 5.0; SPEED = 520.0; SNIFF = 0.7; CHOMP = 0.9
+    reveals = {int(k): v for k, v in (reveals or {}).items()}
+    COUNT = 5.0; SPEED = float(speed or 520.0); SNIFF = 0.7; CHOMP = 0.9
+    if reveals:
+        SNIFF = 0.45; CHOMP = 1.0
     # timeline
     events = []  # (t_start, t_arrive, t_chomp, t_done, pts, n)
     t = COUNT + 0.4; pos = (HALL_X, 1760)
@@ -195,19 +201,28 @@ def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide yo
         im = img.copy(); d = ImageDraw.Draw(im)
         for n, (x, y) in SPOTS.items():
             if n not in eaten:
+                if reveals:
+                    paste_emoji(im, box, x, y, 112)
                 number(d, n, x, y)
         return im
     eaten = []
     states.append(with_numbers(cur, eaten))
     for i, n in enumerate(order):
         (paper if mess == "paper" else crumbs)(cur, *SPOTS[n], seed=n); eaten.append(n)
+        if n in reveals:
+            x, y = SPOTS[n]; em, lab = reveals[n]
+            paste_emoji(cur, em, x, y - 8, 92)
+            dd = ImageDraw.Draw(cur)
+            dd.text((x - 52, y - 58), str(n), font=font(40), fill=(255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(30, 30, 30))
+            lf = font(34); lx = min(W - 20 - dd.textlength(lab, font=lf) / 2, max(20 + dd.textlength(lab, font=lf) / 2, x))
+            dd.text((lx, y + 58), lab, font=lf, fill=(255, 255, 255), anchor="mm", stroke_width=5, stroke_fill=(30, 30, 30))
         states.append(with_numbers(cur, eaten))
 
     end_card = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(end_card)
-    d.text((W / 2, 760), "The survivors are", font=font(70), fill="white", anchor="mm")
-    s_txt = "  &  ".join(str(n) for n in survivors)
+    d.text((W / 2, 760), end_top or "The survivors are", font=font(70), fill="white", anchor="mm")
+    s_txt = end_big or "  &  ".join(str(n) for n in survivors)
     d.text((W / 2, 900), s_txt, font=font(170), fill=(255, 205, 60), anchor="mm", stroke_width=8, stroke_fill=(120, 20, 20))
-    d.text((W / 2, 1080), "Comment your number 👇".replace(" 👇", ""), font=font(60), fill="white", anchor="mm")
+    d.text((W / 2, 1080), end_sub or "Comment your number", font=font(60), fill="white", anchor="mm")
     d.text((W / 2, 1180), handle, font=font(46), fill=(255, 200, 120), anchor="mm")
 
     nframes = int(round(TOTAL * FPS))
@@ -247,8 +262,9 @@ def build(out, order=(8, 3, 5, 10, 1, 7, 4, 6), title="Pick a number to\nhide yo
                     scale = 1 + 0.35 * math.sin(min(1, ph * 3) * math.pi)
                     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov)
                     a = int(255 * min(1, (1 - ph) * 3))
-                    af = font(int(70 + 30 * min(1, ph * 4))); hw = od.textlength(action, font=af) / 2 + 40
-                    od.text((min(W - hw, max(hw, hp[0])), hp[1] - 120), action, font=af,
+                    act = (reveals[ev[5]][1] + "!") if ev[5] in reveals else action
+                    af = font(int(70 + 30 * min(1, ph * 4))); hw = od.textlength(act, font=af) / 2 + 40
+                    od.text((min(W - hw, max(hw, hp[0])), hp[1] - 120), act, font=af,
                             fill=(255, 230, 60, a), anchor="mm", stroke_width=7, stroke_fill=(150, 20, 20, a))
                     im.alpha_composite(ov)
             elif t < hunt_end + exit_dur and t >= hunt_end:
