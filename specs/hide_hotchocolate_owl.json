@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "hotchocolate-owl",
+  "order": [9, 1, 5, 10, 2, 8, 4, 6],
+  "title": "Pick a number to hide\nyour hot chocolate ☕",
+  "hunter": "🦉",
+  "thing": "hot chocolate",
+  "hunter_name": "sneaky owl",
+  "action": "SLURP!",
+  "mess": "crumbs",
+  "intro": "Pick a number to hide your hot chocolate. A sneaky owl is swooping through the house tonight, and only two mugs will survive!",
+  "outro": "Only 3 and 7 survived! Comment your number."
+ }
+}
