@@ -1,0 +1,12 @@
+{
+ "type": "find",
+ "voice": ["Only one percent can find the fireworks. Comment where they are!"],
+ "args": {
+  "seed": "fireworks-1228",
+  "target": "🎆",
+  "name": "the Fireworks",
+  "decoys": ["🎇", "✨", "💥", "🌟", "🎊", "🎉"],
+  "others": ["⛄", "❄️", "🧣", "🧤", "🎁", "🔔", "⭐", "🕯️", "🍪", "🥛", "🧦", "🛷", "☃️", "🎀", "🥂", "🕛", "🎈", "🍾", "🌙", "🪅"],
+  "prompt": "Found them? Comment where 👇"
+ }
+}
