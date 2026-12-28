@@ -1,0 +1,22 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "present-raccoon",
+  "order": [3, 10, 6, 1, 9, 4, 7, 2, 5, 8],
+  "title": "Pick a number to open\nyour mystery gift 🎁",
+  "hunter": "🦝",
+  "thing": "gift",
+  "hunter_name": "sneaky raccoon",
+  "action": "TEAR!",
+  "mess": "paper",
+  "speed": 640,
+  "reveals": {"3": ["🪨", "COAL"], "10": ["🥦", "BROCCOLI"], "6": ["🧲", "A MAGNET"], "1": ["🪣", "A BUCKET"],
+              "9": ["🧄", "GARLIC"], "4": ["🧹", "A BROOM"], "7": ["🥒", "A CUCUMBER"], "2": ["🔋", "A BATTERY"],
+              "5": ["📎", "A PAPERCLIP"], "8": ["💎", "JACKPOT"]},
+  "end_top": "The JACKPOT was",
+  "end_big": "8",
+  "end_sub": "What did you get?",
+  "intro": "Pick a number to open your mystery gift. A sneaky raccoon is tearing them open, and only one box has the jackpot!",
+  "outro": "Number 8 got the jackpot! What did you get? Comment your number."
+ }
+}
