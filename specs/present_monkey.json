@@ -1,0 +1,22 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "present-monkey",
+  "order": [7, 2, 9, 5, 1, 8, 4, 10, 3, 6],
+  "title": "Pick a number to open\nyour mystery gift 🎁",
+  "hunter": "🐒",
+  "thing": "gift",
+  "hunter_name": "cheeky monkey",
+  "action": "RIP!",
+  "mess": "paper",
+  "speed": 640,
+  "reveals": {"7": ["🪨", "COAL"], "2": ["🍌", "A BANANA"], "9": ["🧂", "SALT"], "5": ["🪤", "A MOUSETRAP"],
+              "1": ["🥕", "A CARROT"], "8": ["🧊", "AN ICE CUBE"], "4": ["🔦", "A TORCH"], "10": ["🪴", "A PLANT"],
+              "3": ["🪀", "A YO-YO"], "6": ["🏆", "JACKPOT"]},
+  "end_top": "The JACKPOT was",
+  "end_big": "6",
+  "end_sub": "What did you get?",
+  "intro": "Pick a number to open your mystery gift. A cheeky monkey is ripping them open, and only one box has the jackpot!",
+  "outro": "Number 6 got the jackpot! What did you get? Comment your number."
+ }
+}
