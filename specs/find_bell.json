@@ -1,0 +1,12 @@
+{
+ "type": "find",
+ "voice": ["Only one percent can find the bell. Comment where it is!"],
+ "args": {
+  "seed": "bell-1229",
+  "target": "🔔",
+  "name": "the Bell",
+  "decoys": ["🛎️", "🏆", "🥇", "🌟", "🍯", "🧀"],
+  "others": ["⛄", "❄️", "🧣", "🧤", "🎁", "🕯️", "🍪", "🥛", "🧦", "🛷", "🎀", "🥂", "🕛", "🎈", "🍾", "🌙", "🪅", "🎆", "🎉", "☕"],
+  "prompt": "Found it? Comment where 👇"
+ }
+}
