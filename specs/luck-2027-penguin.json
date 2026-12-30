@@ -1,0 +1,23 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "luck-2027-penguin",
+  "order": [5, 8, 2, 10, 4, 7, 1, 9, 6, 3],
+  "title": "Pick a number to see\nyour 2027 luck 🍀",
+  "hunter": "🐧",
+  "thing": "fortune",
+  "hunter_name": "playful penguin",
+  "action": "CRACK!",
+  "mess": "paper",
+  "speed": 640,
+  "box": "🥠",
+  "reveals": {"5": ["😴", "EXTRA NAPS"], "8": ["✈️", "A BIG TRIP"], "2": ["🍕", "PIZZA YEAR"], "10": ["🧦", "LOST SOCKS"],
+              "4": ["🐶", "A NEW PET"], "7": ["💸", "A PAY RISE"], "1": ["🌧️", "RAINY DAYS"], "9": ["💘", "TRUE LOVE"],
+              "6": ["🎉", "BIG PARTIES"], "3": ["🍀", "JACKPOT"]},
+  "end_top": "The JACKPOT was",
+  "end_big": "3",
+  "end_sub": "What's your 2027 luck?",
+  "intro": "You get one pick. Choose a number to see your 2027 luck. A playful penguin is cracking the fortune cookies, and only one has the jackpot!",
+  "outro": "Number 3 got the jackpot! What's your 2027 luck? Comment your number."
+ }
+}
