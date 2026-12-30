@@ -1,0 +1,12 @@
+{
+ "type": "find",
+ "voice": ["Only one percent can find the clinking glasses. Comment where they are!"],
+ "args": {
+  "seed": "cheers-1230",
+  "target": "🥂",
+  "name": "the Glasses",
+  "decoys": ["🍷", "🍸", "🍹", "🍾", "🥃", "🍺"],
+  "others": ["⛄", "❄️", "🧣", "🧤", "🎁", "🔔", "⭐", "🕯️", "🍪", "🧦", "🛷", "☃️", "🎀", "🕛", "🎈", "🌙", "🪅", "🎆", "🎉", "☕"],
+  "prompt": "Found them? Comment where 👇"
+ }
+}
