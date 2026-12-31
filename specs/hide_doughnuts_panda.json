@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "nye-doughnuts-panda",
+  "order": [9, 2, 6, 10, 4, 1, 8, 3],
+  "title": "Pick a number to hide\nyour New Year doughnuts 🍩",
+  "hunter": "🐼",
+  "thing": "doughnuts",
+  "hunter_name": "hungry panda",
+  "action": "GULP!",
+  "mess": "crumbs",
+  "intro": "Pick a number to hide your New Year's Eve doughnuts. A hungry panda is sneaking through the party, and only two boxes will survive!",
+  "outro": "Only 5 and 7 survived! Comment your number."
+ }
+}
