@@ -1,0 +1,23 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "wish-2027-fox",
+  "order": [2, 7, 4, 10, 1, 6, 3, 8, 5, 9],
+  "title": "Pick a number to see\nwhat 2027 brings you ✨",
+  "hunter": "🦊",
+  "thing": "envelope",
+  "hunter_name": "curious fox",
+  "action": "RIP!",
+  "mess": "paper",
+  "speed": 640,
+  "box": "✉️",
+  "reveals": {"2": ["🥦", "VEGGIES"], "7": ["🏖️", "BEACH TRIP"], "4": ["🐱", "A NEW CAT"], "10": ["⏰", "5AM ALARMS"],
+              "1": ["🍰", "CAKE YEAR"], "6": ["🚗", "A NEW CAR"], "3": ["🦷", "DENTIST"], "8": ["🎮", "GAMING YEAR"],
+              "5": ["😂", "BIG LAUGHS"], "9": ["💰", "JACKPOT"]},
+  "end_top": "The JACKPOT was",
+  "end_big": "9",
+  "end_sub": "What does 2027 bring you?",
+  "intro": "You get one pick. Choose a number to see what 2027 brings you. A curious fox is ripping open the envelopes, and only one has the jackpot!",
+  "outro": "Number 9 got the jackpot! What does 2027 bring you? Comment your number."
+ }
+}
