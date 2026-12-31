@@ -1,0 +1,12 @@
+{
+ "type": "find",
+ "voice": ["Only one percent can find the alarm clock before midnight. Comment where it is!"],
+ "args": {
+  "seed": "clock-1231",
+  "target": "⏰",
+  "name": "the Alarm Clock",
+  "decoys": ["🕰️", "⏱️", "⌚", "⏲️", "🧭", "🕛"],
+  "others": ["⛄", "❄️", "🧣", "🧤", "🎁", "🔔", "⭐", "🕯️", "🍪", "🧦", "🛷", "🎀", "🎈", "🌙", "🪅", "🎆", "🎉", "🥂", "🍾", "☕"],
+  "prompt": "Found it? Comment where 👇"
+ }
+}
