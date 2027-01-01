@@ -1,0 +1,15 @@
+{
+ "type": "hide",
+ "args": {
+  "seed": "ny-day-pancakes-hamster",
+  "order": [1, 6, 3, 9, 5, 10, 2, 7],
+  "title": "Pick a number to hide\nyour New Year pancakes 🥞",
+  "hunter": "🐹",
+  "thing": "pancakes",
+  "hunter_name": "greedy hamster",
+  "action": "MUNCH!",
+  "mess": "crumbs",
+  "intro": "Pick a number to hide your New Year's Day pancakes. A greedy hamster is sneaking through the kitchen, and only two stacks will survive!",
+  "outro": "Only 4 and 8 survived! Comment your number."
+ }
+}
