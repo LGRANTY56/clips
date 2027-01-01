@@ -1,0 +1,42 @@
+{
+ "type": "find",
+ "voice": [
+  "Only one percent can find the snowman on New Year's Day. Comment where it is!"
+ ],
+ "args": {
+  "seed": "snowman-0101",
+  "target": "⛄",
+  "name": "the Snowman",
+  "decoys": [
+   "🐻‍❄️",
+   "🐑",
+   "🥚",
+   "🍙",
+   "🧻",
+   "🧊"
+  ],
+  "others": [
+   "❄️",
+   "🧣",
+   "🧤",
+   "🎁",
+   "🔔",
+   "⭐",
+   "🕯️",
+   "🍪",
+   "🧦",
+   "🛷",
+   "🎀",
+   "🎈",
+   "🌙",
+   "🪅",
+   "🎆",
+   "🎉",
+   "🥂",
+   "🍾",
+   "☕",
+   "🎿"
+  ],
+  "prompt": "Found it? Comment where 👇"
+ }
+}
